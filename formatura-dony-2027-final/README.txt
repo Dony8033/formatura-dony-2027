@@ -1,0 +1,1 @@
+CONVITE DONY — Extraia o ZIP e abra index.html. Para GitHub Pages, envie todos os arquivos e a pasta assets para a raiz do repositório. Settings > Pages > Deploy from a branch > main > / (root). Fotos e áudio ficam públicos; confirme autorização para publicação da música. Edite config.js para alterações futuras.
